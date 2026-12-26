@@ -1,0 +1,28 @@
+# Claves y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datos personales que nunca deben publicarse
+/privado/
+
+# Configuración personal de Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Registros
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*~
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Lo específico del stack se añade en la fase 6
