@@ -34,7 +34,7 @@ El estado de la lectura decide qué botones se ven:
 
 ## Historias de usuario
 
-Son diez historias. Una historia se da por terminada cuando se cumplen todos sus checks.
+Son once historias. Una historia se da por terminada cuando se cumplen todos sus checks.
 
 ### HU-01. Ver mi lectura actual
 
@@ -71,6 +71,7 @@ Como lector, quiero recibir la pregunta del libro al terminarlo, para escribir l
 - [ ] Puedo dejar la reflexión pendiente y escribirla otro día
 - [ ] Puedo editar una reflexión ya guardada
 - [ ] Puedo consultar todas mis reflexiones
+- [ ] Puedo borrar una reflexión sin borrar la lectura
 
 ### HU-05. Recibir una repregunta de la IA
 
@@ -126,9 +127,19 @@ Como lector, quiero registrarme e iniciar sesión, para que mis lecturas y refle
 - [ ] No puedo ver ni modificar datos de otro usuario, aunque conozca su identificador
 - [ ] La sesión se renueva sola mientras uso la app
 
+### HU-11. Gestionar los códigos de invitación
+
+Como administrador, quiero crear, ver y revocar códigos de invitación, para controlar quién entra en la app.
+
+- [ ] Un administrador puede crear códigos de invitación
+- [ ] Un administrador ve sus códigos y si ya se han usado
+- [ ] Un administrador puede revocar un código que no se ha usado
+- [ ] Un lector no puede ver ni gestionar códigos
+- [ ] Un administrador gestiona códigos, pero no puede ver ni modificar las lecturas ni las reflexiones de otros usuarios
+
 ## Fuera del MVP
 
-- Recuperar la contraseña por correo, entrar con Google y roles de administrador.
+- Recuperar la contraseña por correo, entrar con Google, cambiar la contraseña y borrar la cuenta.
 - Conversaciones largas con la IA: solo hay una repregunta.
 - Importar archivos de Excel. La cuenta de Davi arranca con la lectura de Marx, sus fechas, su pregunta y su reflexión.
 - Funciones sociales, como compartir reflexiones o seguir a otros lectores.
@@ -163,6 +174,6 @@ Cada fase empieza cuando Davi aprueba la anterior.
 | 4. Arquitectura | Cada decisión tiene su porqué escrito |
 | 5. Diseño visual | El prototipo en Figma está aprobado |
 | 6. Esqueleto | La lectura de Marx se ve en el iPhone, con la app desplegada |
-| 7. Desarrollo | Se cumplen los checks de HU-01 a HU-04, HU-06 y HU-08 a HU-10 |
+| 7. Desarrollo | Se cumplen los checks de HU-01 a HU-04, HU-06 y HU-08 a HU-11 |
 | 8. IA | Se cumplen los checks de HU-05 y HU-07 con casos reales |
 | 9. Cierre | Davi ha leído un libro entero usando la app |
