@@ -48,6 +48,13 @@ Cada decisión lleva su fecha, su motivo y lo que implica. Si una cambia, no se 
 - **Motivo:** HU-03 y HU-06 son demasiado grandes para una rama corta. Una rebanada entrega algo que se puede usar y probar de principio a fin.
 - **Implica:** cada rebanada tiene su issue, con su resultado, sus checks, sus tareas por capa, cómo probarla y de qué depende. `main` debe funcionar siempre. El formato de rama es `r04-comenzar-terminar`.
 
+### 7. Dos roles: lector y administrador
+
+- **Fecha:** 26/12/2026
+- **Decisión:** hay dos roles. El lector usa su propia biblioteca. El administrador solo gestiona los códigos de invitación y nunca ve los datos de otros usuarios. La primera cuenta administradora no nace por el registro: se crea una sola vez, al preparar la app, directamente en los datos.
+- **Motivo:** cada llamada a la IA cuesta dinero y hay que controlar quién entra (decisión 4), lo que exige ver y revocar códigos.
+- **Implica:** cada operación comprueba el rol además del dueño del dato (decisión 3). La contraseña de la primera cuenta se lee de una variable de entorno, nunca del repositorio.
+
 ## Pendientes
 
 Todas se deciden en la fase 4:
