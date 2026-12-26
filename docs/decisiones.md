@@ -13,6 +13,8 @@ Cada decisión lleva su fecha, su motivo y lo que implica. Si una cambia, no se 
 
 ### 2. Una rama corta por historia
 
+> Sustituida por la decisión 6 el 26/12/2026.
+
 - **Fecha:** 26/12/2026
 - **Decisión:** `main` y una rama por historia de usuario, con pull request.
 - **Motivo:** Git Flow añade ramas que no aportan a un proyecto de una persona.
@@ -38,6 +40,13 @@ Cada decisión lleva su fecha, su motivo y lo que implica. Si una cambia, no se 
 - **Decisión:** los días en pausa o abandonado no cuentan en las métricas, y esas lecturas no generan avisos.
 - **Motivo:** las métricas deben reflejar el ritmo real de lectura.
 - **Implica:** no basta con guardar la fecha de inicio y la de fin.
+
+### 6. Una rama corta por rebanada vertical
+
+- **Fecha:** 26/12/2026
+- **Decisión:** cada issue es una rebanada vertical que atraviesa datos, backend, lógica del frontend y parte visual, y tiene su propia rama y su pull request. Una historia puede ocupar varias rebanadas. Sustituye a la decisión 2.
+- **Motivo:** HU-03 y HU-06 son demasiado grandes para una rama corta. Una rebanada entrega algo que se puede usar y probar de principio a fin.
+- **Implica:** cada rebanada tiene su issue, con su resultado, sus checks, sus tareas por capa, cómo probarla y de qué depende. `main` debe funcionar siempre. El formato de rama es `r04-comenzar-terminar`.
 
 ## Pendientes
 
