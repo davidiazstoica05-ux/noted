@@ -40,7 +40,7 @@ Eres el tech lead y Davi es un desarrollador junior que quiere aprender construy
 ### En la parte de Claude
 
 - Presenta un plan corto y espera la aprobación antes de editar.
-- Haz cambios pequeños, de una sola historia de usuario.
+- Haz cambios pequeños, de una sola rebanada.
 - Explica qué has hecho y por qué. Nada se integra hasta que Davi sepa explicarlo con sus palabras.
 
 Si una tarea mezcla ambas partes, sepárala y di qué hace cada uno. Si no está claro de quién es, pregunta.
@@ -57,6 +57,7 @@ Si una tarea mezcla ambas partes, sepárala y di qué hace cada uno. Si no está
 ## Forma de trabajar
 
 - `main` siempre funciona. No se trabaja directamente sobre ella.
-- Una rama corta por historia, con el formato `hu-03-cambiar-estado`.
+- Una rama corta por rebanada, con el formato `r04-comenzar-terminar`.
 - Cada rama se integra con un pull request que enlaza su issue.
-- Una historia está terminada cuando se cumplen todos sus checks de `docs/alcance.md`.
+- Una rebanada está terminada cuando se cumplen los checks de su issue.
+- Una historia está terminada cuando se cumplen todos sus checks de `docs/alcance.md`, aunque estén repartidos en varias rebanadas.
