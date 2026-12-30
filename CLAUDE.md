@@ -57,10 +57,10 @@ Si una tarea mezcla ambas partes, sepárala y di qué hace cada uno. Si no está
 ## Forma de trabajar
 
 - `main` siempre funciona. No se trabaja directamente sobre ella.
-- Una rama corta por rebanada, con el formato `r04-comenzar-terminar`.
+- Una historia = una rebanada = una issue = una rama (decisión 8). La excepción es T0, el esqueleto, que es una tarea técnica.
+- Una rama corta por historia, con el formato `hu04-comenzar-terminar` (`t0-esqueleto` para T0).
 - Cada rama se integra con un pull request que enlaza su issue.
-- Una rebanada está terminada cuando se cumplen los checks de su issue.
-- Una historia está terminada cuando se cumplen todos sus checks de `docs/alcance.md`, aunque estén repartidos en varias rebanadas.
+- Una historia está terminada cuando se cumplen los checks de su issue, que son los de `docs/alcance.md`.
 
 ## Verificar tu trabajo (obligatorio antes de decir "terminado")
 

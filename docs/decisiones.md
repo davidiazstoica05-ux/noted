@@ -43,6 +43,8 @@ Cada decisión lleva su fecha, su motivo y lo que implica. Si una cambia, no se 
 
 ### 6. Una rama corta por rebanada vertical
 
+> Sustituida por la decisión 8 el 30/12/2026.
+
 - **Fecha:** 26/12/2026
 - **Decisión:** cada issue es una rebanada vertical que atraviesa datos, backend, lógica del frontend y parte visual, y tiene su propia rama y su pull request. Una historia puede ocupar varias rebanadas. Sustituye a la decisión 2.
 - **Motivo:** HU-03 y HU-06 son demasiado grandes para una rama corta. Una rebanada entrega algo que se puede usar y probar de principio a fin.
@@ -54,6 +56,13 @@ Cada decisión lleva su fecha, su motivo y lo que implica. Si una cambia, no se 
 - **Decisión:** hay dos roles. El lector usa su propia biblioteca. El administrador solo gestiona los códigos de invitación y nunca ve los datos de otros usuarios. La primera cuenta administradora no nace por el registro: se crea una sola vez, al preparar la app, directamente en los datos.
 - **Motivo:** cada llamada a la IA cuesta dinero y hay que controlar quién entra (decisión 4), lo que exige ver y revocar códigos.
 - **Implica:** cada operación comprueba el rol además del dueño del dato (decisión 3). La contraseña de la primera cuenta se lee de una variable de entorno, nunca del repositorio.
+
+### 8. Una historia = una rebanada = una issue = una rama
+
+- **Fecha:** 30/12/2026
+- **Decisión:** cada historia de usuario es una rebanada vertical con su propia issue, su rama y su pull request. La única excepción es T0, el esqueleto: una tarea técnica que no es historia. Las historias se renumeran en el orden en que se construyen. Sustituye a la decisión 6.
+- **Motivo:** repartir una historia en varias rebanadas dejaba checks repartidos o duplicados y obligaba a mantener dos numeraciones (HU y R). Con una sola, cada check tiene un único dueño.
+- **Implica:** una historia se termina cuando se cumplen sus checks, que son los de su issue. `docs/alcance.md` lleva la tabla Historia → issue. El formato de rama es `hu04-comenzar-terminar` (`t0-esqueleto` para T0). Si una historia resulta demasiado grande para una rama corta, se divide la historia en el documento de alcance, no la issue.
 
 ## Pendientes
 
