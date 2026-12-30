@@ -172,6 +172,8 @@ Como administrador, quiero crear, ver y revocar códigos de invitación, para co
 | HU-12 | #14 | HU-02, HU-03 |
 | HU-13 | #15 | HU-01 |
 
+El check de la HU-02 «ofrece crear o generar un bloque» solo ofrece crear hasta que la HU-12 (fase 8) añade el botón de generar. Por eso la fase 7 puede cerrarse con ese check a medias.
+
 ## Fuera del MVP
 
 - Recuperar la contraseña por correo, entrar con Google, cambiar la contraseña y borrar la cuenta.
