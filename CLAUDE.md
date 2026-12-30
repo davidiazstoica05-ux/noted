@@ -9,7 +9,7 @@ Lee ambos documentos antes de proponer cambios.
 
 ## Fase actual
 
-**Fase 2: repositorio y herramientas.** Actualiza esta línea al cambiar de fase.
+**Fase 3: datos.** Actualiza esta línea al cambiar de fase.
 
 Las fases son: 1. Alcance, 2. Repositorio y herramientas, 3. Datos, 4. Arquitectura, 5. Diseño visual, 6. Esqueleto, 7. Desarrollo, 8. IA, 9. Cierre.
 
@@ -61,3 +61,20 @@ Si una tarea mezcla ambas partes, sepárala y di qué hace cada uno. Si no está
 - Cada rama se integra con un pull request que enlaza su issue.
 - Una rebanada está terminada cuando se cumplen los checks de su issue.
 - Una historia está terminada cuando se cumplen todos sus checks de `docs/alcance.md`, aunque estén repartidos en varias rebanadas.
+
+## Verificar tu trabajo (obligatorio antes de decir "terminado")
+
+1. Ejecuta los comandos de verificación de cada carpeta del repo (backend y frontend) y **pega la salida** en tu respuesta y en la PR. Compilar, tests unitarios y de integración, lint y build: todo en verde, con cero errores y cero warnings. Los comandos concretos se escriben aquí al elegir el stack en la fase 4.
+2. **Nunca** saltes, desactives, borres ni debilites un test que falla para que pase. Si crees que un test
+   está mal, para y explícamelo.
+3. Antes de abrir la PR, lanza un **subagente revisor** que no haya visto la conversación, con este encargo:
+   "Revisa el diff de esta rama contra la issue, `docs/alcance.md` y CLAUDE.md. Busca: criterios de aceptación sin
+   cubrir, tests que solo comprueban el caso feliz o están sobreajustados a la implementación, consultas
+   sin filtrar por usuario, fechas calculadas sin una fuente de tiempo inyectable o sin la zona del usuario, reglas de
+   integridad de `docs/alcance.md` sin aplicar, y secretos o datos personales en logs." Corrige lo que encuentre o
+   justifica en la PR por qué no.
+4. Si toca UI, ábrela a 390 px de ancho y comprueba que se ve y funciona.
+5. En la descripción de la PR, añade una sección "Verificación" con los comandos ejecutados, su resultado
+   y lo que encontró el revisor.
+
+Cuando Davi corrija el mismo tipo de error dos veces, propón añadir la regla a este fichero.

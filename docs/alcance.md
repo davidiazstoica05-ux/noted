@@ -34,7 +34,7 @@ El estado de la lectura decide qué botones se ven:
 
 ## Historias de usuario
 
-Son once historias. Una historia se da por terminada cuando se cumplen todos sus checks.
+Son once historias. Una historia se da por terminada cuando se cumplen todos sus checks. Cada historia se reparte en una o varias rebanadas: ver [Historias y rebanadas](#historias-y-rebanadas).
 
 ### HU-01. Ver mi lectura actual
 
@@ -137,6 +137,31 @@ Como administrador, quiero crear, ver y revocar códigos de invitación, para co
 - [ ] Un lector no puede ver ni gestionar códigos
 - [ ] Un administrador gestiona códigos, pero no puede ver ni modificar las lecturas ni las reflexiones de otros usuarios
 
+## Historias y rebanadas
+
+Las issues de GitHub (R0 a R13) son la fuente de verdad del reparto en rebanadas (decisión 6). Los checks de cada issue están copiados palabra por palabra de este documento: si cambia uno, cambia el otro.
+
+| Historia | Rebanadas | Está terminada cuando |
+| --- | --- | --- |
+| HU-01. Ver mi lectura actual | R2, R12 | Termina la R2. El check de «generar un bloque» se cumple del todo con la R12 |
+| HU-02. Moverme por los bloques | R5 | Termina la R5 |
+| HU-03. Cambiar el estado de una lectura | R4, R6, R7 | Terminan la R4 y la R7. La R6 aporta los estados que faltan |
+| HU-04. Reflexionar al terminar | R7, R8 | Terminan la R7 y la R8 |
+| HU-05. Recibir una repregunta de la IA | R11 | Termina la R11 |
+| HU-06. Crear bloques y lecturas a mano | R3, R8 | Terminan la R3 y la R8 |
+| HU-07. Generar un bloque con IA | R12 | Termina la R12 |
+| HU-08. Consultar mis métricas | R9 | Termina la R9 |
+| HU-09. Recibir un aviso si llevo tiempo con un libro | R10 | Termina la R10 |
+| HU-10. Acceder a mi cuenta | R1 | Termina la R1 |
+| HU-11. Gestionar los códigos de invitación | R13 | Termina la R13 |
+
+La R2 cierra los cuatro checks de HU-01, pero el de «ofrece crear o generar un bloque» solo ofrece crear hasta que la R12 (fase 8) añade el botón de generar. Por eso la fase 7 puede cerrarse con ese check a medias.
+
+Dos rebanadas no cierran checks de historia:
+
+- **R0** no pertenece a ninguna historia: es el esqueleto de la fase 6.
+- **R6** no cierra ningún check. Se da por terminada con su «Cómo probarlo a mano», y la R7 depende de ella para completar la tabla de estados.
+
 ## Fuera del MVP
 
 - Recuperar la contraseña por correo, entrar con Google, cambiar la contraseña y borrar la cuenta.
@@ -166,14 +191,14 @@ El frontend, el backend y la base de datos se eligen en la fase 4. La autenticac
 
 Cada fase empieza cuando Davi aprueba la anterior.
 
-| Fase | Se cierra cuando |
-| --- | --- |
-| 1. Alcance | Este documento está aprobado |
-| 2. Repositorio y herramientas | Claude Code conoce el proyecto y respeta el reparto del trabajo |
-| 3. Datos | El modelo cubre todas las historias |
-| 4. Arquitectura | Cada decisión tiene su porqué escrito |
-| 5. Diseño visual | El prototipo en Figma está aprobado |
-| 6. Esqueleto | La lectura de Marx se ve en el iPhone, con la app desplegada |
-| 7. Desarrollo | Se cumplen los checks de HU-01 a HU-04, HU-06 y HU-08 a HU-11 |
-| 8. IA | Se cumplen los checks de HU-05 y HU-07 con casos reales |
-| 9. Cierre | Davi ha leído un libro entero usando la app |
+| Fase | Rebanadas | Se cierra cuando |
+| --- | --- | --- |
+| 1. Alcance | — | Este documento está aprobado |
+| 2. Repositorio y herramientas | — | Claude Code conoce el proyecto y respeta el reparto del trabajo |
+| 3. Datos | — | El modelo cubre todas las historias |
+| 4. Arquitectura | — | Cada decisión tiene su porqué escrito |
+| 5. Diseño visual | — | El prototipo en Figma está aprobado |
+| 6. Esqueleto | R0 | La lectura de Marx se ve en el iPhone, con la app desplegada |
+| 7. Desarrollo | R1 a R10 y R13 | Se cumplen los checks de HU-01 a HU-04, HU-06 y HU-08 a HU-11 |
+| 8. IA | R11 y R12 | Se cumplen los checks de HU-05 y HU-07 con casos reales |
+| 9. Cierre | — | Davi ha leído un libro entero usando la app |
